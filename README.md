@@ -25,7 +25,7 @@ Customer churn prediction is a supervised model that helps businesses identify a
 
 ### 1. Clone the repository:
 ```bash
-git clone https://github.com/DevHoussem/customer-chrun-prediction.git
+git clone https://github.com/DevHoussem/customer-churn-prediction.git
 cd sales-data-analysis
 ```
 ### 2. Install dependencies
